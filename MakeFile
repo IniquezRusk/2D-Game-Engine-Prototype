@@ -1,0 +1,5 @@
+all:
+	g++ main.cpp level1.cpp -Iinclude -Llib -lmingw32 -lSDL2main -lSDL2 -o main.exe 
+
+level1:
+	g++ level1.cpp -Iinclude -Llib -lmingw32 -lSDL2main -lSDL2 -o level1.exe
